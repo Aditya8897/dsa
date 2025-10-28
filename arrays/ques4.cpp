@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-// FInd the index of the target element in the array
+// Find the index of the target element in the array
 
 int main()
 {
