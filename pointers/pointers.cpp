@@ -9,6 +9,7 @@ int main()
     ptr = &_velocity;
     cout << "The value of velocity is: " << *ptr << endl;
     cout << "The address of velocity is: " << ptr << endl;
-    *(ptr + 1);
+    ptr++;
+    cout << "The address of velocity is: " << ptr << endl;
     return 0;
 }
